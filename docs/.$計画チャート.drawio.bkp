@@ -1,0 +1,49 @@
+<mxfile host="Electron">
+  <diagram name="ページ-1" id="y2bJnzd1d27BNsOtRYvF">
+    <mxGraphModel dx="2049" dy="1416" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yZoULwPAc3ezQVl9Tz2p-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="券売機作成" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="yZoULwPAc3ezQVl9Tz2p-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="路線図メーカー作成" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="yZoULwPAc3ezQVl9Tz2p-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="それっぽい&lt;br&gt;ホームページ作成&lt;br&gt;(ポートフォリオ兼任?)" vertex="1">
+          <mxGeometry height="60" width="130" x="40" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="yZoULwPAc3ezQVl9Tz2p-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="架空鉄道の&lt;br&gt;個人開発計画" vertex="1">
+          <mxGeometry height="60" width="120" as="geometry" />
+        </mxCell>
+        <mxCell id="yZoULwPAc3ezQVl9Tz2p-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="乗り換えアプリ作成&lt;div&gt;最速最安計算&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="yZoULwPAc3ezQVl9Tz2p-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="運賃計算システム作成" vertex="1">
+          <mxGeometry height="60" width="140" x="360" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="yZoULwPAc3ezQVl9Tz2p-9" edge="1" parent="1" source="yZoULwPAc3ezQVl9Tz2p-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="yZoULwPAc3ezQVl9Tz2p-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="590" y="380" as="sourcePoint" />
+            <mxPoint x="640" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yZoULwPAc3ezQVl9Tz2p-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="路線図に距離を同期" vertex="1">
+          <mxGeometry height="60" width="140" x="220" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="yZoULwPAc3ezQVl9Tz2p-11" edge="1" parent="1" source="yZoULwPAc3ezQVl9Tz2p-2" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="yZoULwPAc3ezQVl9Tz2p-10" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="590" y="380" as="sourcePoint" />
+            <mxPoint x="640" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yZoULwPAc3ezQVl9Tz2p-12" edge="1" parent="1" source="yZoULwPAc3ezQVl9Tz2p-10" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="yZoULwPAc3ezQVl9Tz2p-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="590" y="390" as="sourcePoint" />
+            <mxPoint x="640" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

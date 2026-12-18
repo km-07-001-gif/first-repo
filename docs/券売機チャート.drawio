@@ -1,0 +1,92 @@
+<mxfile host="65bd71144e">
+    <diagram id="1Kd2CLKo3TsJv0ghMhOO" name="ページ-1">
+        <mxGraphModel dx="686" dy="389" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-15" edge="1" parent="1" source="Uf4Y84sYXIbmJRBtCVHW-1" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Uf4Y84sYXIbmJRBtCVHW-14">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-29" edge="1" parent="1" source="Uf4Y84sYXIbmJRBtCVHW-1" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Uf4Y84sYXIbmJRBtCVHW-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-1" parent="1" style="whiteSpace=wrap;html=1;" value="一連の操作&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;作成(済)&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="40" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-13" edge="1" parent="1" source="Uf4Y84sYXIbmJRBtCVHW-2" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Uf4Y84sYXIbmJRBtCVHW-12">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-2" parent="1" style="whiteSpace=wrap;html=1;" value="デザイン作る&lt;div&gt;(JRその他を参考&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="200" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-9" edge="1" parent="1" source="Uf4Y84sYXIbmJRBtCVHW-3" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Uf4Y84sYXIbmJRBtCVHW-6">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-3" parent="1" style="whiteSpace=wrap;html=1;" value="Jsonなりなんなりに&lt;div&gt;数値データを移行&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="200" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-5" edge="1" parent="1" source="Uf4Y84sYXIbmJRBtCVHW-2" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="Uf4Y84sYXIbmJRBtCVHW-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-26" edge="1" parent="1" source="Uf4Y84sYXIbmJRBtCVHW-6" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Uf4Y84sYXIbmJRBtCVHW-25">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="560" y="190"/>
+                            <mxPoint x="560" y="550"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-6" parent="1" style="whiteSpace=wrap;html=1;" value="設定画面作って&lt;div&gt;Jsonを編集できるようにする&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="360" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-7" parent="1" style="whiteSpace=wrap;html=1;" value="第1フェーズ" vertex="1">
+                    <mxGeometry height="30" width="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-8" parent="1" style="whiteSpace=wrap;html=1;" value="第2&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;フェーズ&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="30" width="120" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="音入れ" vertex="1">
+                    <mxGeometry height="60" width="120" x="360" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-16" edge="1" parent="1" source="Uf4Y84sYXIbmJRBtCVHW-14" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Uf4Y84sYXIbmJRBtCVHW-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-17" edge="1" parent="1" source="Uf4Y84sYXIbmJRBtCVHW-14" style="edgeStyle=none;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="Uf4Y84sYXIbmJRBtCVHW-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-14" parent="1" style="whiteSpace=wrap;html=1;" value="金額ぶち込むときのリアリティ向上&lt;div&gt;(おつり､ICなど)&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="40" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-18" parent="1" style="whiteSpace=wrap;html=1;" value="周遊切符などの画面追加" vertex="1">
+                    <mxGeometry height="60" width="120" x="40" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-19" parent="1" style="whiteSpace=wrap;html=1;" value="一度に複数枚買える&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;ように&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="200" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-20" parent="1" style="whiteSpace=wrap;html=1;" value="ICのチャージ画面追加" vertex="1">
+                    <mxGeometry height="60" width="120" x="360" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-21" parent="1" style="whiteSpace=wrap;html=1;" value="駅名で買えるように&lt;div&gt;(計算システムできてから)&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="150" x="40" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-23" parent="1" style="whiteSpace=wrap;html=1;" value="第3&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;フェーズ&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="30" width="120" y="400" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-24" parent="1" style="whiteSpace=wrap;html=1;" value="モデリング(??)" vertex="1">
+                    <mxGeometry height="60" width="120" x="240" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-28" edge="1" parent="1" source="Uf4Y84sYXIbmJRBtCVHW-25" style="edgeStyle=none;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Uf4Y84sYXIbmJRBtCVHW-21">
+                    <mxGeometry relative="1" x="-0.0108" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="460" y="460"/>
+                            <mxPoint x="115" y="460"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Uf4Y84sYXIbmJRBtCVHW-25" parent="1" style="whiteSpace=wrap;html=1;" value="路線図と同期" vertex="1">
+                    <mxGeometry height="60" width="120" x="400" y="520" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
