@@ -1,13 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 .button-1 {
-    display: inline-block;
+    display: inline-flex;
+    align-items: flex-start;
+    justify-content: center;
     width: 150px;
     min-height: 100px;
     margin: 5px ;
     padding: 16px;
     border: none;
     border-radius: 2px;
-    background-image: linear-gradient(0deg,#000000 0%, #000000 95%, #ffffff 100%);
+    background-image: linear-gradient(0deg,#000000 0%,#202020 10%, #202020 90%, #ffffff 100%);
     color: #ffffff;
     font-weight: 600;
-    font-size: 1em;
+    font-size: 2.5em;
+}
+.button-config {
+    display: flex;
+    justify-content: center;
+    margin-left: auto;
+    width: 50px;
+    min-height: 10px;
+    margin: 5px ;
+    padding: 6px;
+    border: none;
+    border-radius: 2px;
+    background-color: #000000;
+    color: #ffffff;
+    font-weight: 400;
+    font-size: 1.0em;
 }

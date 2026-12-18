@@ -11,8 +11,7 @@ export default function SelectFareScreen({ onSelectTicket }) {
             className="button-1"
             onClick={() => onSelectTicket(ticket)}
           >
-            {ticket.name}
-            <span>{ticket.fare}円</span>
+            <span>{ticket.fare}</span>
           </button>
         ))}
       </div>

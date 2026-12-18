@@ -1,8 +1,9 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import SelectFareScreen from './components/screens/SelectFareScreen';
 import PaymentScreen from './components/screens/PaymentScreen';
 import ProcessingScreen from './components/screens/ProcessingScreen';
 import SuccessScreen from './components/screens/SuccessScreen';
+import Header from "./components/layout/Header";
 
 export default function App() {
   // ステップ管理: 'SELECT' | 'PAYMENT' | 'PROCESSING' | 'SUCCESS'
@@ -23,31 +24,32 @@ export default function App() {
   return (
     <div>
       <div>
+        <Header />
+      </div>
+
+      <div style={{ backgroundColor: '#bfc6cc', minHeight: '100vh' }}>
         <div>
-          <span>TICKET MACHINE SIMULATOR</span>
-          <span></span>
-        </div>
+          <div>
+            {step === 'SELECT' && (
+              <SelectFareScreen onSelectTicket={handleSelectTicket} />
+            )}
 
-        <div>
-          {step === 'SELECT' && (
-            <SelectFareScreen onSelectTicket={handleSelectTicket} />
-          )}
+            {step === 'PAYMENT' && (
+              <PaymentScreen 
+                selectedTicket={selectedTicket} 
+                onPay={handlePay}
+                onCancel={() => setStep('SELECT')}
+              />
+            )}
 
-          {step === 'PAYMENT' && (
-            <PaymentScreen 
-              selectedTicket={selectedTicket} 
-              onPay={handlePay}
-              onCancel={() => setStep('SELECT')}
-            />
-          )}
+            {step === 'PROCESSING' && (
+              <ProcessingScreen onFinish={() => setStep('SUCCESS')} />
+            )}
 
-          {step === 'PROCESSING' && (
-            <ProcessingScreen onFinish={() => setStep('SUCCESS')} />
-          )}
-
-          {step === 'SUCCESS' && (
-            <SuccessScreen onReset={() => setStep('SELECT')} />
-          )}
+            {step === 'SUCCESS' && (
+              <SuccessScreen onReset={() => setStep('SELECT')} />
+            )}
+          </div>
         </div>
       </div>
     </div>
